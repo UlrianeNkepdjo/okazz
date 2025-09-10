@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "999091429002",
+    "project_id": "todolist-e495f",
+    "storage_bucket": "todolist-e495f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999091429002:android:3fca57a2d5a35d3b205773",
+        "android_client_info": {
+          "package_name": "com.example.whatsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCw8zfCklRZ_ri0on2hLg7KT6weERUvols"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
